@@ -51,10 +51,9 @@ A real model words its answers differently every time, and it sometimes asks a q
 
 ## Web page
 
-A simple screen for class demos: chat, Approve and Reject buttons, a tickets list and the steps of each turn.
+A simple screen for demos: chat, Approve and Reject buttons, a tickets list and the steps of each turn.
 
 ```bash
-pip install -r requirements-ui.txt
 streamlit run app.py
 ```
 
